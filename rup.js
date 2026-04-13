@@ -1,0 +1,11 @@
+const express = require("express");
+const app = express();
+
+app.get('/', (req, res )=>{
+    res.send("server is runinng");
+
+});
+
+app.listen(9000,() =>{
+    console.log(" http://localhost:9000")
+});
